@@ -112,14 +112,17 @@ The :code:`/api/addresses/:email/messages` and
 Reading with POP3
 -----------------
 
-Mailsac supports reading received email with clients that allow plaintext POP3
-on port 110. You must own the Enhanced Email Address you want to read.
+To read mail for an Enhanced Email Address you own, connect to
+**poppy.mailsac.com** on **port 995** and select **SSL/TLS**. The connection
+is encrypted before your client sends your credentials. Use TLS 1.2 or later.
 
 .. warning::
 
-   POP3 sends credentials and message contents without transport encryption.
-   SSL/TLS and STARTTLS are not supported. For encrypted access, use the
-   `Mailsac Website`_ or the HTTPS `REST API`_.
+   If your client uses port 110, change both the port and the security setting.
+   Port 110 still works but sends credentials and mail in plain text. There is
+   no automatic upgrade or STARTTLS. Keep certificate verification enabled.
+   If your client cannot use SSL/TLS, use the `Mailsac Website`_ or the HTTPS
+   `REST API`_.
 
 **Authentication**
 
@@ -136,13 +139,10 @@ Dashboard_ -> *Manage Email Addresses* -> Select the
 
 **Email Client Configuration**
 
-Use a client that supports plaintext POP3. Clients that require TLS or an
-outgoing SMTP server cannot use these settings as a complete mail-account
-configuration. Do not assume that every Outlook version or setup is compatible.
-
-Mailsac does not provide outgoing SMTP or IMAP. Existing interface labels such
-as *SMTP Key* and *POP/SMTP* refer to credentials and settings also used for
-POP3; they do not provide an outgoing SMTP server.
+Keep your existing username and password when switching to port 995.
+Use the incoming mail settings below. Clients that require an outgoing mail
+server may need a separate provider. Mailsac does not provide outgoing SMTP
+or IMAP.
 
 .. list-table:: POP3 connection settings
    :widths: 30 70
@@ -157,9 +157,11 @@ POP3; they do not provide an outgoing SMTP server.
    * - **Password**
      - `API Key`_ or the Enhanced Email Address password
    * - **Port**
-     - 110
+     - 995
    * - **Connection security**
-     - Plaintext; no SSL/TLS or STARTTLS
+     - SSL/TLS (implicit TLS)
+   * - **Authentication**
+     - Normal password (USER/PASS) inside the encrypted connection
 
 .. _sec_reading_mail_attachments:
 
