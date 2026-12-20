@@ -100,8 +100,8 @@ systems, or respond to incoming mail in sophisticated ways - without having to s
 or mess around with SMTP code.
 
 
-Prerequsites
-^^^^^^^^^^^^
+Prerequisites
+^^^^^^^^^^^^^
 * `Mailsac API Key <https://mailsac.com/api-keys>`_
 * Node.js and npm
 * :ref:`Private email address with websocket configured <sec_private_address_for_websocket>`
@@ -132,11 +132,17 @@ Setup
       "dependencies": {
         "ws": "^2.2.3"
       }
+    }
 
 .. code-block:: bash
     :caption: **Install required node packages**
 
     npm install
+
+.. warning::
+   The connection URL contains your API key. Keep it out of logs, along with
+   the inbox addresses and email contents. If a real key was shared, replace it
+   and revoke the old key.
 
 .. code-block:: javascript
    :caption: **Create example.js file with the following contents**
@@ -147,29 +153,49 @@ Setup
    // Mailsac uses secure WebSockets. This is the WebSocket API base endpoint.
    const BASE_URL = 'wss://sock.mailsac.com/incoming-messages';
 
-   // In this example, we pull the username and API key from environment variables.
-   // You could also hardcode the credentials, or use a package like node-config for managing them.
    const username = process.env.MAILSAC_USER;
    const apiKey = process.env.MAILSAC_KEY;
    // List the addresses you want to receive messages for.
    // You MUST have WebSocket forwarding turned on for the addresses!
    const listenAddresses = process.env.ADDRESSES;
 
-   const urlParams = '?_id=' + username + '&key=' +apiKey+ '&addresses=' + listenAddresses;
+   if (!username || !apiKey || !listenAddresses) {
+     throw new Error('Set MAILSAC_USER, MAILSAC_KEY and ADDRESSES first.');
+   }
+   const params = new URLSearchParams({
+     _id: username, key: apiKey, addresses: listenAddresses
+   });
 
-   log('attempting to open WebSocket to', BASE_URL + urlParams);
-   const ws = new WebSocket(BASE_URL + urlParams);
+   log('Opening WebSocket');
+   const ws = new WebSocket(BASE_URL + '?' + params);
 
    ws.on('open', function () {
      log('WebSocket opened');
    });
 
-   ws.on('error', function (err) {
-     log('connection error', err);
+   ws.on('error', function () {
+     log('WebSocket connection error');
    });
 
    ws.on('message', function (data) {
-     log(data);
+     let event;
+     try {
+       event = JSON.parse(data.toString());
+     } catch {
+       log('Unexpected WebSocket frame');
+       return;
+     }
+     if (event && event.status === 200 && event.msg === 'Listening') {
+       log('Listening for email');
+     } else if (event && event._id && event.inbox) {
+       log('Email received');
+     } else {
+       log('Unexpected WebSocket event');
+     }
+   });
+
+   ws.on('close', function () {
+     log('WebSocket closed');
    });
 
 
@@ -192,14 +218,17 @@ Launch WebSocket Example
 .. code-block:: bash
     :caption: **Expected output**
 
-    attempting to open WebSocket to wss://sock.mailsac.com/incoming-messages?_id=username&key=apikey&addresses=user1@mailsac.com
+    Opening WebSocket
     WebSocket opened
-    {"status":200,"msg":"Listening","addresses":["user1@mailsac.com"]}
+    Listening for email
 
+Send a test message to a configured address. The console should print
+``Email received``. Use the parsed event in your test without printing its
+contents. The sample payload below illustrates what the test receives.
 
-
-Now, when an email messages are delivered to user1@mailsac.com, they will also be sent to your WebSocket. Try sending
-a message - it will be parsed into JSON and logged to the console.
+This example stops when the connection closes. For a long-running test,
+reconnect with backoff and use the REST API to check for messages that
+arrived during the gap.
 
 
 .. code-block:: json
