@@ -10,8 +10,8 @@ Overview
 
 The Load Testing feature is available to subscribers of our `Business,
 Business+ and Enterprise plans <pricing_>`_. This feature allows you to create a
-temporary domain for sending and receiving emails, enabling you to test
-the performance of your sending email service.
+temporary domain that receives the emails your service sends, enabling you to
+test the performance of your sending email service.
 
 Key details:
 

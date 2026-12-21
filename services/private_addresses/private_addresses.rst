@@ -12,7 +12,7 @@ Private Email Addresses have additional features:
 - :ref:`Forward to Slack <doc_slack_webhook>`
 - :ref:`sec_webhook_forwarding`
 - :ref:`Forward to a Web Socket <doc_websocket>`
-- `Read / Send Mail using a mail client <https://mailsac.com/docs/fetch-messages-with-pop3>`_
+- `Read mail using a mail client <https://mailsac.com/docs/fetch-messages-with-pop3>`_
 - `Purge inbox <https://blog.mailsac.com/2020/07/21/easy-purging-of-inboxes/>`_
 
 Reserve an Enhanced Address

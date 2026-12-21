@@ -108,15 +108,13 @@ your domain.
 Domain verification requires the addition of a TXT record to validate domain
 ownership.
 
-Receiving mail requires configuring MX records. Sending mail requires
-configuring DKIM and SPF records.
+Receiving mail requires configuring MX records.
 
 The following sections will show how to:
 
 - Add a custom domain to Mailsac
 - Verify ownership of a custom domain using a TXT record
 - Configure a custom domain to receive mail by adding an MX record
-- Configure a custom domain to send mail by adding DKIM and SPF records
 
 Adding a Custom Domain
 ^^^^^^^^^^^^^^^^^^^^^^
@@ -216,45 +214,6 @@ Configure Custom Domain for Receiving Mail
    "MX Record Type" section of "DNS Records"
 
    .. image:: byod_mx_verified.png
-      :width: 600px
-      :align: center
-
-.. _sec_configure_dkim_spf_records:
-
-Configure Custom Domain for Sending Mail
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. warning:: Sending outbound SMTP email has been deprecated.
-
-#. Create a TXT record for DKIM (DomainKeys Identified Mail) with
-   the hostname and value found on the DNS Setup page under the
-   `Custom Domains <dash_custom_domains_>`_ page.
-
-   See :ref:`sec_txt_record_links` and DNS provider specific
-   instructions
-
-   .. image:: byod_dkim.png
-      :width: 600px
-      :align: center
-
-
-#. Create a TXT record for SPF (Sender Policy Framework) with the
-   hostname and value found on the DNS Setup page on the
-   `Custom Domains <dash_custom_domains_>`_ page.
-
-   See :ref:`sec_spf_record_links` for DNS provider specific
-   instructions
-
-   .. image:: byod_spf.png
-      :width: 600px
-      :align: center
-
-#. Confirm DKIM and SPF records.
-
-   If the DKIM and SPF records are correct, an "OK" image will appear
-   next to the "DKIM Public Key"  and "SPF" section of "DNS Records"
-
-   .. image:: byod_dkim_spf_verified.png
       :width: 600px
       :align: center
 

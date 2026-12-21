@@ -7,9 +7,9 @@ DNS Verification
 ================
 
 DNS (Domain Name System) is at the core of the internet and email delivery.
-When configuring a :ref:`BYO Domain <section_byod_configuration>` DKIM and SPF
-records are required to confirm domain ownership and enable outbound mail. MX
-records are required to receive mail at Mailsac.
+When configuring a :ref:`BYO Domain <section_byod_configuration>`, a TXT record
+confirms that you own the domain, and MX records are required to receive mail at
+Mailsac. Mailsac does not send outbound mail.
 
 Tools to Verify DNS Records
 ---------------------------

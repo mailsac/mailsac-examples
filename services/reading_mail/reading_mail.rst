@@ -105,7 +105,7 @@ The :code:`/api/addresses/:email/messages` and
 
 1. Generate an API by selecting `API Keys <https://mailsac.com/api-keys>`_ from
    the Dashboard_.
-2. Send email using curl or your favorite HTTP library. :ref:`Code Examples <sec_read_mail_message>`
+2. Read email using curl or your favorite HTTP library. :ref:`Code Examples <sec_read_mail_message>`
 
 .. _sec_reading_mail_pop3:
 
