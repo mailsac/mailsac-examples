@@ -132,6 +132,9 @@ temporary elevation to a :ref:`root account session <sec_team_user_root_elevatio
 A team user's password serves both as the password to the Mailsac.com
 website and the `REST API`_.
 
+If the team user has turned on multi-factor authentication, the password works on
+the website only. Create an API key for the `REST API`_.
+
 Create Team User
 ^^^^^^^^^^^^^^^^^
 
