@@ -1,6 +1,6 @@
 .. meta::
    :description: Why email didn't reach a Mailsac inbox or custom domain: sender blocks, the 2.5MB
-      size limit, throttling, MX records, spam filtering and the deny list.
+      size limit, throttling, MX records and the deny list.
 
 .. _Dashboard: https://mailsac.com/dashboard
 .. _deny list: https://mailsac.com/docs/api#tag/Email-Stats-API/paths/~1mailstats~1blacklist/get
@@ -29,7 +29,6 @@ received it could be because of:
 * The sending SMTP service has a queue
 * The sending domain, IP address, or receiving address is on the
   `deny list`_
-* The message may have been marked as spam by the :ref:`Spam Filter <sec_spam_filter>`.
 
 .. note::
   If you have a Mailsac subscription you should be sending to
@@ -48,7 +47,6 @@ receiving email with no setup. If mail doesn't arrive, check for:
 * The sending SMTP service has a queue
 * The sending domain, IP address, or receiving address is on the
   `deny list`_
-* The message may have been marked as spam by the :ref:`Spam Filter <sec_spam_filter>`.
 
 Sending to a Bring Your Own Domain (BYOD) Private Domain
 --------------------------------------------------------
@@ -62,7 +60,6 @@ configuring the MX records see our :ref:`BYODomain Configuration
 * The sending SMTP service has a queue
 * The sending domain, IP address, or receiving address is on the
   `deny list`_
-* The message may have been marked as spam by the :ref:`Spam Filter <sec_spam_filter>`.
 
 Sender Limits
 -------------
@@ -109,37 +106,6 @@ Whitelisting can be requested for:
 - Sending addresses
 - Receiving domains
 - Receiving addresses
-
-.. _sec_spam_filter:
-
-Spam Filter
------------
-
-Mailsac applies a spam filter to all incoming email.
-
-In the single inbox view, a "spam" label appears in the subject line.
-
-.. figure:: inbox_view_spam.png
-   :align: center
-   :width: 400px
-
-The `Unified Inbox`_ displays messages classified as spam in the "Spam"
-folder. Spam messages skip the inbox.
-
-.. figure:: inbox_app_spam.png
-   :align: center
-   :width: 400px
-
-The spam filter can be controlled at an account level.
-
-To disable or enable the spam filter, select `Account Settings`_ from
-the Dashboard_ and toggle the spam filter setting. This change will only
-apply to new emails received.
-
-.. figure:: spam_filter_toggle.png
-   :align: center
-   :width: 400px
-
 
 Mailsac Deny List
 -----------------
