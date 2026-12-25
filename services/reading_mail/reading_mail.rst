@@ -140,9 +140,9 @@ Dashboard_ -> *Manage Email Addresses* -> Select the
 **Email Client Configuration**
 
 Keep your existing username and password when switching to port 995.
-Use the incoming mail settings below. Clients that require an outgoing mail
-server may need a separate provider. Mailsac does not provide outgoing SMTP
-or IMAP.
+Use the incoming mail settings below. Mailsac does not provide outgoing SMTP
+or IMAP. If your client asks for an outgoing mail server, use another
+provider's.
 
 .. list-table:: POP3 connection settings
    :widths: 30 70

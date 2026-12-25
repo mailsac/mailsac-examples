@@ -42,8 +42,7 @@ Sending to a Zero-Setup Private Domain (@mydomain.msdc.co)
 ----------------------------------------------------------
 
 The Zero-Setup Private Domains handle all MX record changes. You can start
-receiving email with virtually no setup. If you are still have problems
-receiving mail it could be because of:
+receiving email with no setup. If mail doesn't arrive, check for:
 
 * Large message size. The max message size is 2.5MB
 * The sending SMTP service has a queue
@@ -58,7 +57,7 @@ The BYOD Private Domain requires MX record changes. For assistance in
 configuring the MX records see our :ref:`BYODomain Configuration
 <section_byod_configuration>`.
 
-* MX Records are incorrect or have no propagated
+* MX Records are incorrect or have not propagated
 * Large message size. The max message size is 2.5MB
 * The sending SMTP service has a queue
 * The sending domain, IP address, or receiving address is on the

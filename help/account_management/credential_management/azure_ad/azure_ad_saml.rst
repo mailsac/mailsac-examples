@@ -71,8 +71,7 @@ Configuring Microsoft Entra
       Entity ID and Reply URL.
 
 #. In the "Attributes & Claims" section, you will need to send
-   the Unique User Identifier (Name ID) to Mailsac. The default for this should be
-   acceptable.
+   the Unique User Identifier (Name ID) to Mailsac. Keep the default.
 
    .. figure:: user_attributes_and_claims.png
       :align: center

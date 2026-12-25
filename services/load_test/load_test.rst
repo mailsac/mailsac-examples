@@ -22,10 +22,8 @@ Key details:
 * **Operations Limit**: Each email received counts towards your monthly
   :ref:`Operations limit<doc_api_calls>`.
 
-This service helps customers validate the throughput of their email systems
-. In the past, we discouraged using Mailsac for load testing due to the
-strain on our infrastructure. The Load Testing Emails feature is
-specifically designed to handle high email volumes efficiently.
+Use it to measure the throughput of your email system. The Load Testing
+Emails feature is built to handle high email volumes.
 
 Instructions
 ------------
