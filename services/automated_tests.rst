@@ -16,14 +16,11 @@ nothing to create first. You need an API key from the
 Guides
 ------
 
+- :ref:`doc_guide_playwright`
+- :ref:`doc_guide_cypress`
+- :ref:`doc_guide_selenium`
 - `One-time codes and magic links <https://mailsac.com/pages/test-otp-and-magic-link-emails/>`_:
   the same two tests in Playwright, Cypress, Python and Selenium (Java)
-- `Playwright <https://blog.mailsac.com/playwright-email-testing/>`_: signup and
-  password-reset emails
-- `Cypress <https://mailsac.com/pages/cypress-email-testing/>`_: signup codes, reset links
-  and magic links
-- `Selenium <https://blog.mailsac.com/using-selenium-to-test-account-signup/>`_: signup
-  emails with Node.js
 
 Packages
 --------

@@ -31,6 +31,15 @@ Table of Contents
 
 .. toctree::
    :maxdepth: 1
+   :caption: Test Email in Your Framework
+   :name: sec-guides
+
+   guides/playwright_email_testing
+   guides/cypress_email_testing
+   guides/selenium_email_testing
+
+.. toctree::
+   :maxdepth: 1
    :caption: REST API Examples
    :name: sec-api_examples:
 
