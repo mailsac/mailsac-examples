@@ -3,7 +3,7 @@
 Privacy Policy
 ==============
 
-Revised October 13, 2026
+Revised December 26, 2026
 
 Mailsac is a service of Habitat AI Incorporated, which acquired Mailsac from
 Forking Software LLC on September 8, 2026.
