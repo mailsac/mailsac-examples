@@ -125,6 +125,11 @@ Cloudflare           DNS, CDN, and DDoS protection
 Bank of America      Banking
 ===================  ============================================================
 
+3g. Page interaction information, such as scrolling, clicks, mouse movements and typing activity. We use it to find
+problems and improve the service. We keep it for up to 12 months and do not sell it or share it with advertisers.
+In the European Economic Area, the United Kingdom and Switzerland we collect it only with your consent.
+`Turn it off in this browser <https://mailsac.com/stop-recording>`_.
+
 4. Your Access To and Control Over Information
 ----------------------------------------------
 You may opt out of specials and new products of features from us.
