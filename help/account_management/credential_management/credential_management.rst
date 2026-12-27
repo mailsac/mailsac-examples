@@ -249,6 +249,8 @@ the user login on the `API Keys and Users`_ page.
 
    Remove Team user.
 
+.. _sec_saml_sso:
+
 SAML/SSO Integration
 --------------------
 
@@ -290,13 +292,13 @@ Next, configure your identity provider.
 Adding SAML Users
 ^^^^^^^^^^^^^^^^^
 
-In order to login using SSO a :ref:`team user <sec_sub_account_user>`
-must be created with a username that matches the name ID returned from the SAML SSO
-provider. This is typically the username used to authenticate to the
-identity provider.
+Your identity provider can add and remove the users by itself: see
+:ref:`doc_scim`.
 
-After the user is added as a team account user they will be able to login
-using SAML SSO.
+To add them by hand, create a :ref:`team user <sec_sub_account_user>` with a
+username that matches the name ID your SAML SSO provider returns. This is
+typically the username used to authenticate to the identity provider. The user
+can then login using SAML SSO.
 
 .. figure:: ../saml/saml_sub_account.png
    :align: center
