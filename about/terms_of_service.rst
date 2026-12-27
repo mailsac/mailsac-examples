@@ -5,11 +5,10 @@ Terms of Service and Acceptable Use Policy
 
 .. contents:: :local:
 
-Revised December 26, 2026
+Revised December 27, 2026
 
-On September 8, 2026, Habitat AI Incorporated acquired Mailsac from Forking
-Software LLC. Habitat AI Incorporated now operates Mailsac and has assumed these
-terms. References to Mailsac, "we" and "us" mean Habitat AI Incorporated.
+Mailsac is operated by Habitat AI Incorporated. References to Mailsac, "we" and
+"us" mean Habitat AI Incorporated.
 
 1. Preamble
 -----------
@@ -81,15 +80,15 @@ i. You agree to be a good citizen of this service and will not engage in any
    usage may be limited in a way which may be undesirable to you.
 j. This service reserves the right to delete or block any email for any reason
    without notice and without stating any reason.
-k. Unless otherwise indicated, by using the service you acknowledge that all
-   of your incoming emails are public, not private, and unsecured, and not
-   under copyright or ownership.
+k. By using public inboxes you acknowledge that email sent to them is public,
+   not private, and unsecured, and not under copyright or ownership. Email to
+   your private addresses and private custom domains is not public.
 l. This service makes no guarantees about how long email will be retained,
    neither minimum nor maximum, or that email will be accepted or received.
 m. This service is offered for use with NO WARRANTIES and MAKES NO PROMISES
-   THAT IT WILL FUNCTION AS INTENDED OR UNINTENDED. There is no "service level
-   agreement" nor any guarantee of service uptime. We provide uptime system
-   metrics, such as https://status.mailsac.com, on a purely information basis.
+   THAT IT WILL FUNCTION AS INTENDED OR UNINTENDED. Service uptime is
+   guaranteed only where a separate Service Level Agreement says so (section 6).
+   We provide uptime system metrics, such as https://status.mailsac.com, on a purely information basis.
    Nor is status or uptime information required to be available.
 n. Use of mailsac to receive emails to facilitate the creation of multiple
    accounts or identities with a third party where the customer does not have
@@ -170,8 +169,8 @@ e. Receipt, Delivery, and Message Accuracy Guarantees
 
    EMAIL MESSAGE RECEIPT AND DELIVERY IS NOT GUARANTEED. Mailsac.com has many
    processes and systems in place built up over years, which result in high
-   availability and reliability. Nonetheless the service does NOT provide a
-   Service Level Agreement or any certainty of receiving mail.
+   availability and reliability. Without a separate Service Level
+   Agreement, the receipt of mail is not guaranteed.
 
    While this service does not intend for messages to be altered, there may be
    arbitrary changes whether during transit or storage which are made without
@@ -223,14 +222,12 @@ quality of service for all other customers.
 6. Uptime and Support
 ---------------------
 
-This service follows a best-effort policy to maintain uptime. No service level
-agreement (SLA) exists, for any customer, paying or non-paying, personal or
-commercial. No SLA is offered on any Mailsac website, including but not limited
-to: mailsac.com, Mailsac API, SMTP services, forums, documentation, or blog.
+A guaranteed uptime is available as a separate Service Level Agreement (SLA),
+which takes precedence over this section. Contact support@team.mailsac.com to
+add one to an Enterprise plan.
 
-Customers wanting service uptime guarantees must contact a Mailsac account
-executive to purchase a Service Level Agreement (SLA) superceding this
-agreement.
+Without an SLA, this service follows a best-effort policy to maintain uptime,
+and uptime is not guaranteed.
 
 Support response times are not guaranteed, but support will make a best effort
 to respond promptly. Support is not offered in any language other than US
@@ -485,3 +482,6 @@ b. No waiver by any party at any time of any other provision of this agreement
 ------------
 
 Support email address: support@team.mailsac.com
+
+Habitat AI Incorporated acquired Mailsac from Forking Software LLC on September
+8, 2026, and assumed these terms.
