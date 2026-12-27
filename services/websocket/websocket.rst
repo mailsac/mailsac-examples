@@ -175,6 +175,7 @@ Setup
 
    ws.on('error', function () {
      log('WebSocket connection error');
+     process.exitCode = 1;
    });
 
    ws.on('message', function (data) {
@@ -189,6 +190,12 @@ Setup
        log('Listening for email');
      } else if (event && event._id && event.inbox) {
        log('Email received');
+     } else if (event && event.status === 400) {
+       log('Refused: check MAILSAC_KEY and ADDRESSES');
+       process.exitCode = 1;
+     } else if (event && event.status === 401) {
+       log('Refused: your account must own every address in ADDRESSES');
+       process.exitCode = 1;
      } else {
        log('Unexpected WebSocket event');
      }
@@ -225,6 +232,9 @@ Launch WebSocket Example
 Send a test message to a configured address. The console should print
 ``Email received``. Use the parsed event in your test without printing its
 contents. The sample payload below illustrates what the test receives.
+
+If the connection fails or is refused, the program says why and exits with
+code 1, so a CI job fails too.
 
 This example stops when the connection closes. For a long-running test,
 reconnect with backoff and use the REST API to check for messages that
