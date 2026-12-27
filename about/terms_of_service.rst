@@ -5,7 +5,7 @@ Terms of Service and Acceptable Use Policy
 
 .. contents:: :local:
 
-Revised October 12, 2026
+Revised December 26, 2026
 
 On September 8, 2026, Habitat AI Incorporated acquired Mailsac from Forking
 Software LLC. Habitat AI Incorporated now operates Mailsac and has assumed these
@@ -154,15 +154,17 @@ c. Mailsac does not accept responsibility for damages done by compromised
    - system integration support from Mailsac to you
    - comprise the standard reasons for such access
 
-d. We may aggregate information included in emails, inbound and outbound
-   metadata, email attachments, or email body information, for sale or sharing
-   with third parties or customers. This aggregated information is useful for
+d. We may aggregate information included in emails sent to public inboxes,
+   their metadata, attachments, or body, for sale or sharing with third
+   parties or customers. This aggregated information is useful for
    understanding system trends, spam and viruses sent by malicious systems.
+   We do not sell the contents of email in private reserved addresses or
+   custom domains.
 
    The Privacy Policy supercedes this agreement, and outlines additional detail
-   around sharing of public and private email. When in doubt, THE USER ASSUMES
-   CONTENTS OF THEIR DATA ON MAILSAC.COM MAY BE SHARED WITH OTHER PARTIES.
-   Mailsac is not a service for conducting sensitive or private matters.
+   around sharing of public and private email. THE USER ASSUMES THAT THE
+   CONTENTS OF PUBLIC INBOXES MAY BE READ BY AND SHARED WITH OTHER PARTIES.
+   Public inboxes are not for sensitive or private matters.
 
 e. Receipt, Delivery, and Message Accuracy Guarantees
 
@@ -196,7 +198,8 @@ f. Email Security
    - the SMTP protocol is not guaranteed to be transmitted under encryption
    - when encrypted in transit, email may use broken or insufficient encryption
      algorithms
-   - stored emails may not be encrypted at rest
+   - Mailsac encrypts stored emails at rest, but other providers that handled a
+     message may not
    - third parties (including but not limited to routers, ISPs, intermediary
      providers, email providers including Mailsac) may decrypt and store email,
      even though it was not the message's final destination
