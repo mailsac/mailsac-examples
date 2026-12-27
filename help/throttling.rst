@@ -44,8 +44,10 @@ the number of emails received. This stage is done without customer notification.
 
 Messages are delayed by up to about 1 minute.
 
-2. Mailsac SMTP server returns a 421 error message
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2. The message is put off with a 450 error
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-A 421 error message means that the number of messages has exceeded the
-throttling limits. Retry the delivery later.
+The Mailsac SMTP server answers ``450 4.7.1 Message temporarily rate limited, please retry later``
+when the number of messages has exceeded the throttling limits. Mail servers
+try such a message again by themselves. When your own code delivers directly to
+Mailsac, retry the delivery later.
