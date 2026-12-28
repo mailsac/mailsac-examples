@@ -6,3 +6,4 @@
    delivery_confirmation
    download_all_inbox_attachments
    verify_email_address
+   manage_domains_and_api_keys

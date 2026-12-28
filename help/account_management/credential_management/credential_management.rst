@@ -105,6 +105,9 @@ considerations as a password.
 
    Create new API key
 
+An API key can also create and delete API keys and domains, after you allow it for that key. See
+:ref:`doc_manage_domains_and_api_keys`.
+
 .. _sec_sub_account_user:
 
 Team Users
