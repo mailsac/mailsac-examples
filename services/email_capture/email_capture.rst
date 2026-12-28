@@ -17,9 +17,9 @@ Email messages sent using Email Capture will not be delivered to
 the :code:`To` recipients but instead will be available by looking up the :code:`To`
 recipient via the `Mailsac website`_ or `Mailsac API`_.
 
-By default, captured emails are public. To keep captured mail private, toggle the
-:ref:`sec_private_captured_email` option in your account settings. This will "star"
-captured messages.
+Captured email to addresses outside mailsac.com can be read only by your account. An
+address at mailsac.com is a public inbox. To keep captured email private there too, turn
+on :ref:`sec_private_captured_email` in your account settings.
 
 Sending Using Email Capture
 ---------------------------
@@ -141,9 +141,9 @@ accept all mail, regardless of the destination domain.
 Considerations
 --------------
 
-- All email sent will be public (Unless sent to a :ref:`custom domain
-  <doc_custom_domains>` or configured to be
-  :ref:`private <sec_private_captured_email>`)
+- Email captured for an address at mailsac.com is public, unless you make it
+  :ref:`private <sec_private_captured_email>`. All other captured email is private
+  to your account.
 - Each message sent will count as an Operation (Op)
 
 Email Capture Use Cases
