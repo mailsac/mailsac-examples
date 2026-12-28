@@ -3,6 +3,12 @@
 Contact and Support
 ===================
 
+Plans, Security Reviews and Invoices
+------------------------------------
+
+Ask us about team plans, higher volumes, a security review or paying by invoice on our
+`contact page <https://mailsac.com/contact>`_.
+
 Feature Requests
 ----------------
 
@@ -20,8 +26,7 @@ during business hours, USA West Coast Pacific Time (PDT/PST).
 Browse our `documentation <https://docs.mailsac.com>`_ on this website. Common use cases are answered here.
 The `API Specification <https://mailsac.com/docs/api>`_ has additional detail.
 
-If you are not on a Business, Business+ or Enterprise plan, please post to the forum. API integration questions which
-are received via our support email may be redirected to the forum.
+On the free and Indie plans, the forum is the place for technical questions.
 
 Mail Not Received
 -----------------
@@ -34,11 +39,11 @@ The most common support request is about mail not being received. Read this arti
 Business and Enterprise Support
 -------------------------------
 
-For service setup issues, billing questions, and sales support, contact:
+For service setup issues and billing questions, contact:
 
 **support@team.mailsac.com**
 
-including the following information, or we will not be able to immediately help you:
+Please include the following, so that we can help you right away:
 
 1. Your account ID / **username**, and the account with an active subscription, if on an `Enterprise plan <https://mailsac.com/enterprise>`_ 
 
