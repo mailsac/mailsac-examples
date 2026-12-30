@@ -129,6 +129,12 @@ problems and improve the service. We keep it for up to 12 months and do not sell
 In the European Economic Area, the United Kingdom and Switzerland we collect it only with your consent.
 `Turn it off in this browser <https://mailsac.com/stop-recording>`_.
 
+3h. Visit statistics: which pages you open and for how long, the site or campaign that led you here, your country, the
+type of your device, browser and operating system, how fast a page loads, and errors on it. We use them to count visits
+and improve the service. We keep them for up to 12 months and do not sell them or share them with advertisers. To tell
+visitors apart, we keep a random number in your browser. In the European Economic Area, the United Kingdom and
+Switzerland we do not keep one. `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
+
 4. Your Access To and Control Over Information
 ----------------------------------------------
 You may opt out of specials and new products of features from us.
