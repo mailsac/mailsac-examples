@@ -22,29 +22,20 @@ Save this as ``tests/mailsac.ts``. It has no dependencies.
 
     import { randomUUID } from 'node:crypto';
 
-    const api = 'https://mailsac.com/api';
-    const headers = { 'Mailsac-Key': process.env.MAILSAC_API_KEY! };
-
     // A new address for every test. There is nothing to create first.
     export function newAddress() {
       return `signup-${randomUUID()}@${process.env.MAILSAC_DOMAIN || 'mailsac.com'}`;
     }
 
-    // Checks the inbox every two seconds until the email arrives.
-    export async function waitForEmail(address: string, subject: string, timeoutMs = 60_000) {
-      const deadline = Date.now() + timeoutMs;
-      while (Date.now() < deadline) {
-        const res = await fetch(`${api}/addresses/${address}/messages`, { headers });
-        if (!res.ok) throw new Error(`Mailsac API returned ${res.status}`);
-        const messages: { _id: string; subject: string; links: string[] }[] = await res.json();
-        const message = messages.find((m) => m.subject.includes(subject));
-        if (message) {
-          const body = await fetch(`${api}/text/${address}/${message._id}`, { headers });
-          return { links: message.links, text: await body.text() };
-        }
-        await new Promise((resolve) => setTimeout(resolve, 2_000));
-      }
-      throw new Error(`No "${subject}" email arrived for ${address}`);
+    // Answers as soon as the email arrives, with its text, links and codes.
+    export async function waitForEmail(address: string, subject: string) {
+      const search = new URLSearchParams({ subject, timeout: '45' }); // seconds
+      const res = await fetch(`https://mailsac.com/api/addresses/${address}/messages/wait?${search}`, {
+        headers: { 'Mailsac-Key': process.env.MAILSAC_API_KEY! },
+      });
+      const email = await res.json();
+      if (!res.ok) throw new Error(`Mailsac: ${email.message}`);
+      return email as { text: string; links: string[]; codes: string[] };
     }
 
 Write the tests
@@ -59,7 +50,7 @@ email and open its link.
     import { test, expect } from '@playwright/test';
     import { newAddress, waitForEmail } from './mailsac';
 
-    test.setTimeout(90_000); // longer than the 60-second wait for the email
+    test.setTimeout(75_000); // longer than the 45-second wait for the email
 
     test('confirms a signup with the emailed code', async ({ page }) => {
       const address = newAddress();
@@ -68,9 +59,7 @@ email and open its link.
       await page.getByRole('button', { name: 'Sign up' }).click();
 
       const email = await waitForEmail(address, 'Confirm your email');
-      const code = email.text.match(/\b\d{6}\b/)![0];
-
-      await page.getByLabel('6-digit code').fill(code);
+      await page.getByLabel('6-digit code').fill(email.codes[0]);
       await page.getByRole('button', { name: 'Verify' }).click();
       await expect(page.getByRole('heading', { name: 'Email verified' })).toBeVisible();
     });
@@ -117,6 +106,7 @@ DNS changes and is included in every paid plan. Set ``MAILSAC_DOMAIN`` to your d
 If the email doesn't arrive
 ---------------------------
 
+- After 45 seconds the test fails with "No matching email reached" and the address.
 - Open https://mailsac.com/inbox/ followed by the address to see what arrived.
 - Check that your app sent the email to that exact address, and that the subject matches.
 - A 401 means the API key is wrong. A 429 means the account has used its operations
@@ -126,6 +116,8 @@ If the email doesn't arrive
 More
 ----
 
+- `All settings of the waiting call <https://mailsac.com/docs/api/#tag/Messages/operation/WaitForMessage>`_:
+  sender, start time and up to 50 seconds
 - `Playwright email testing in depth <https://blog.mailsac.com/playwright-email-testing/>`_:
   password resets, shared accounts and a full GitHub Actions workflow
 - `One-time codes and magic links <https://mailsac.com/pages/test-otp-and-magic-link-emails/>`_

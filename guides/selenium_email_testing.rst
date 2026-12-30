@@ -24,8 +24,6 @@ Save this as ``test_signup.py``. Change the element names and the subject to mat
 .. code-block:: python
 
     import os
-    import re
-    import time
     import uuid
 
     import requests
@@ -33,8 +31,6 @@ Save this as ``test_signup.py``. Change the element names and the subject to mat
     from selenium.webdriver.common.by import By
     from selenium.webdriver.support.ui import WebDriverWait
 
-    API = "https://mailsac.com/api"
-    HEADERS = {"Mailsac-Key": os.environ["MAILSAC_API_KEY"]}
     APP_URL = os.environ.get("APP_URL", "http://localhost:3000")
 
 
@@ -43,18 +39,15 @@ Save this as ``test_signup.py``. Change the element names and the subject to mat
         return f"signup-{uuid.uuid4()}@{os.environ.get('MAILSAC_DOMAIN', 'mailsac.com')}"
 
 
-    def wait_for_email(address, subject, timeout=60):
-        """Checks the inbox every two seconds until the email arrives."""
-        deadline = time.time() + timeout
-        while time.time() < deadline:
-            res = requests.get(f"{API}/addresses/{address}/messages", headers=HEADERS, timeout=10)
-            res.raise_for_status()
-            for message in res.json():
-                if subject in message["subject"]:
-                    body = requests.get(f"{API}/text/{address}/{message['_id']}", headers=HEADERS, timeout=10)
-                    return message["links"], body.text
-            time.sleep(2)
-        raise TimeoutError(f'No "{subject}" email arrived for {address}')
+    def wait_for_email(address, subject):
+        """Answers as soon as the email arrives, with its text, links and codes."""
+        res = requests.get(
+            f"https://mailsac.com/api/addresses/{address}/messages/wait",
+            params={"subject": subject, "timeout": 45},
+            headers={"Mailsac-Key": os.environ["MAILSAC_API_KEY"]},
+        )
+        assert res.ok, res.text
+        return res.json()
 
 
     def test_signup_with_emailed_code():
@@ -67,16 +60,14 @@ Save this as ``test_signup.py``. Change the element names and the subject to mat
             driver.find_element(By.NAME, "email").send_keys(address)
             driver.find_element(By.CSS_SELECTOR, "button[type=submit]").click()
 
-            links, text = wait_for_email(address, "Confirm your email")
-            code = re.search(r"\b\d{6}\b", text).group()
-
-            driver.find_element(By.NAME, "code").send_keys(code)
+            email = wait_for_email(address, "Confirm your email")
+            driver.find_element(By.NAME, "code").send_keys(email["codes"][0])
             driver.find_element(By.CSS_SELECTOR, "button[type=submit]").click()
             WebDriverWait(driver, 10).until(lambda d: "Email verified" in d.page_source)
         finally:
             driver.quit()
 
-To follow a link instead of typing a code, pick it from ``links`` and open it with
+To follow a link instead of typing a code, pick it from ``email["links"]`` and open it with
 ``driver.get``. A password-reset test works the same way.
 
 Run it
@@ -102,6 +93,7 @@ DNS changes and is included in every paid plan. Set ``MAILSAC_DOMAIN`` to your d
 If the email doesn't arrive
 ---------------------------
 
+- After 45 seconds the test fails with "No matching email reached" and the address.
 - Open https://mailsac.com/inbox/ followed by the address to see what arrived.
 - Check that your app sent the email to that exact address, and that the subject matches.
 - A 401 means the API key is wrong. A 429 means the account has used its operations
@@ -111,6 +103,8 @@ If the email doesn't arrive
 More
 ----
 
+- `All settings of the waiting call <https://mailsac.com/docs/api/#tag/Messages/operation/WaitForMessage>`_:
+  sender, start time and up to 50 seconds
 - `Selenium with Node.js <https://blog.mailsac.com/using-selenium-to-test-account-signup/>`_
 - `Selenium with Java <https://mailsac.com/pages/test-otp-and-magic-link-emails/>`_, on the page
   about one-time codes and magic links
