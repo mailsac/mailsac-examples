@@ -29,14 +29,15 @@ The following actions count as one Op:
   to view an email.
 - Inbound message to an :ref:`enhanced address <doc_private_addresses>`
 - Inbound message to a :ref:`custom domain <doc_custom_domains>`
-- Publish message to a :ref:`WebSocket <doc_websocket>`
-- Publish message to :ref:`Webhook <doc_webhook_setup>`
-- Publish message to :ref:`Slack <doc_slack_webhook>`
+- Every push of a message after the first one, to a
+  :ref:`WebSocket <doc_websocket>`, a :ref:`Webhook <doc_webhook_setup>` or
+  :ref:`Slack <doc_slack_webhook>`
 
 The following actions **do not** count as an Op:
 
 - Viewing messages via the website
 - Deleting messages via the website
+- The first push of a message to a WebSocket, a Webhook or Slack
 - Forwarding (re-routing) mail internally to another
   :ref:`Mailsac address <sec_forward_to_another_mailsac_address>`
 
@@ -52,9 +53,9 @@ periodically throughout the day.
 Calculating Ops Usage
 ---------------------
 
-Ops are calculated by summing the number of calls to the
-`REST API`_,  messages published to WebSockets, Webhooks, and Slack, and
-messages sent to a custom domain.
+Ops are the sum of calls to the `REST API`_, messages received at your
+enhanced addresses and custom domains, and pushes of the same message after
+the first one.
 
 Inbound Message Ops
 -------------------------
