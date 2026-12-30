@@ -3,7 +3,7 @@
 Privacy Policy
 ==============
 
-Revised December 27, 2026
+Revised December 30, 2026
 
 Mailsac is a service of Habitat AI Incorporated.
 

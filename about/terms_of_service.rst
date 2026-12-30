@@ -5,7 +5,7 @@ Terms of Service and Acceptable Use Policy
 
 .. contents:: :local:
 
-Revised December 27, 2026
+Revised December 30, 2026
 
 Mailsac is operated by Habitat AI Incorporated. References to Mailsac, "we" and
 "us" mean Habitat AI Incorporated.
