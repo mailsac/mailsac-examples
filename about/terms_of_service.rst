@@ -131,14 +131,16 @@ a. Public and Private Email
    Enhanced addresses will not be accessible publicly and access to messages
    will be provided only to those with:
 
-      i. a validated username and password, which grants a temporary access
+      i. a validated username and password, or a validated login with Google, GitHub or
+         your company's single sign-on, which grants a temporary access
          "session" which may be stored in a cookie
       ii. a validated API key (smtp key, api access key, or other key)
 
-b. If you believe your username, password, or API key has been compromised, you
-   agree to:
+b. If you believe your username, password, API key, or the Google or GitHub account you
+   log in with has been compromised, you agree to:
 
-      i. change your compromised password, or delete the compromised API key
+      i. change your compromised password, delete the compromised API key, or switch
+         off login with Google or GitHub on your account page
       ii. and contact the Mailsac support email address immediately.
 
 c. Mailsac does not accept responsibility for damages done by compromised

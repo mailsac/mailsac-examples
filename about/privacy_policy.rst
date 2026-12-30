@@ -155,6 +155,11 @@ to, IP address, geographic information, or cookies may be used to identify the u
 you about the products/services. It may be shared with 3rd parties as described throughout this privacy policy, but it
 will not be sold or shared with advertisers.
 
+5d. You can sign up and log in with a Google or GitHub account. Google or GitHub then confirms your email address to us.
+We keep that address and your account number there. GitHub also sends us your public profile and your other email
+addresses, which we do not keep. We never see your password there. Google or GitHub learns that you use Mailsac.
+You can switch this off on your account page.
+
 6. Orders
 ---------
 We request information from you on our order and checkout forms via third party.
