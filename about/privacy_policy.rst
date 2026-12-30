@@ -121,6 +121,7 @@ Slack                Internal team communication
 Quickbooks           Accounting
 Microsoft            Email
 Cloudflare           DNS, CDN, and DDoS protection
+Unspam               Email previews and inbox placement tests
 Bank of America      Banking
 ===================  ============================================================
 
