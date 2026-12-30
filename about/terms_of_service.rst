@@ -295,8 +295,10 @@ b. Usage metrics are tracked. Usage includes but is not limited to:
    usage.
 
    We do not share this analytics data of individual usage with third parties,
-   except when it is necessary to comply with verified requests of fraud,
-   hacking, or other legally dubious behavior. We use the data internally to
+   except with service providers who process it for us under written agreements
+   (see our :ref:`privacy policy <privacy_policy>`), or when it is necessary to comply
+   with verified requests of fraud, hacking, or other legally dubious behavior.
+   We use the data internally to
    study spam, study traffic, respond to scaling needs, and to provide more
    useful services, or to aggregate anonymously into products. We may choose to
    sell anonymized or aggregated usage data.
