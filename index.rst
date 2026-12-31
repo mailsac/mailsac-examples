@@ -2,8 +2,6 @@
    :description: Mailsac docs for developers and QA: receive test email at disposable addresses or
       custom domains, then read it by REST API, WebSocket, webhook or POP3.
 
-.. mailsac-examples documentation master file, created by Forking Software LLC
-
 Mailsac Documentation
 =====================
 
@@ -50,6 +48,8 @@ Table of Contents
    :caption: Use and Integration of Mailsac
    :name: sec-services
 
+   services/wait_for_email
+   services/authenticators
    services/api_calls/api_calls
    services/message_storage/message_storage
    services/attachments
@@ -67,6 +67,16 @@ Table of Contents
    services/load_test/load_test
    services/automated_tests
    services/mcp_server/mcp_server
+
+.. toctree::
+   :maxdepth: 1
+   :caption: Check the Email Itself
+   :name: sec-checks
+
+   services/spam_check
+   services/inbox_placement
+   services/email_previews
+   services/html_checker
 
 
 .. toctree::

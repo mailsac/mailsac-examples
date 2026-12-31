@@ -1,7 +1,7 @@
 .. meta::
    :description: The official Mailsac MCP server gives AI coding agents such as Claude Code,
-      Cursor and VS Code disposable test inboxes: create an address, wait for the email,
-      read its links and one-time codes.
+      Cursor and VS Code disposable test inboxes, email previews, spam checks and inbox
+      placement tests.
 
 .. _npm package: https://www.npmjs.com/package/@mailsac/mcp
 .. _GitHub repository: https://github.com/mailsac/mailsac-mcp
@@ -9,6 +9,8 @@
 .. _API keys page: https://mailsac.com/api-keys
 .. _domains page: https://mailsac.com/domains
 .. _pricing: https://mailsac.com/pricing
+.. _previews: https://mailsac.com/pages/email-previews/
+.. _tests: https://mailsac.com/pages/email-spam-test/
 
 .. _doc_mcp_server:
 
@@ -19,7 +21,9 @@ The official Mailsac MCP server (`npm package`_, `GitHub repository`_, MIT licen
 connects Mailsac to AI coding agents that speak the `Model Context Protocol`_:
 Claude Code, Cursor, VS Code, Claude Desktop and others. It gives the agent
 disposable test inboxes, so it can check the email your application sends:
-sign-up confirmations, password resets, magic links and one-time codes.
+sign-up confirmations, password resets, magic links and one-time codes. It can also
+check the email itself: how it looks in Gmail, Outlook and Apple Mail, what breaks
+there, its spam score, and whether it lands in the inbox.
 
 A typical request to the agent:
 
@@ -28,6 +32,13 @@ A typical request to the agent:
 The agent creates a unique address, fills in the sign-up form, waits for the
 confirmation email, follows the link or types the code, and reports what it found.
 The same tools help it write and debug end-to-end tests for those flows.
+
+Or, for the email itself:
+
+   Preview emails/order.html in all email apps and fix what looks broken.
+
+The agent sends the file to Mailsac, looks at the pictures, changes the HTML and
+previews it again.
 
 Tools
 -----
@@ -48,7 +59,7 @@ Tools
      - Waits until a matching email arrives (optionally by subject, sender or
        time), then returns the subject, text, links, the most likely
        confirm/reset/login link (``actionLink``) and candidate one-time codes.
-     - 1 per check, plus 1 to read
+     - 3 for the email, 1 for every 50 seconds without one
    * - ``list_emails``
      - Lists the emails stored at an address, newest first.
      - 1
@@ -61,6 +72,32 @@ Tools
    * - ``list_domains``
      - Lists the account's private domains, for use with ``create_test_address``.
      - 1
+   * - ``check_html``
+     - Finds what breaks in Gmail, Outlook, Apple Mail and others, broken links and
+       images, and template fields that were not filled in, each with how to fix it.
+       Takes a local ``.html`` file, HTML, or a received email.
+     - 1
+   * - ``check_spam``
+     - Gives a received email a spam score from 0 to 10, with SPF, DKIM, DMARC,
+       blocklists and what to fix.
+     - 1
+   * - ``preview_email``
+     - Opens an email in 10 email apps and takes 13 pictures. Takes a local
+       ``.html`` file, HTML, or a received email.
+     - 1 every 10 seconds while it waits, and one of your previews
+   * - ``view_preview``
+     - Shows up to 4 of the pictures to the agent.
+     - 1 per picture
+   * - ``start_placement_test``
+     - Returns the addresses of 22 real mailboxes at Gmail, Outlook, Yahoo and
+       others, and a code for your email.
+     - 1, and one of your tests once the email arrives
+   * - ``get_placement_test``
+     - Tells where that email landed: inbox, tab, spam or missing, and what to fix.
+     - 1 every 10 seconds while it waits
+
+Every plan has some previews and inbox placement tests each month, also the free one.
+You can buy more `previews`_ and `tests`_.
 
 Setup
 -----
@@ -80,7 +117,7 @@ or newer is required.
 
       Cursor reads ``.cursor/mcp.json`` in the project; Claude Desktop reads
       ``claude_desktop_config.json``. Other clients that use the same format work
-      the same way.
+      the same way. Don't commit the file with your key in it.
 
       .. code-block:: json
 
@@ -96,7 +133,7 @@ or newer is required.
 
    .. tab:: VS Code
 
-      Add the server to ``.vscode/mcp.json``.
+      Add the server to ``.vscode/mcp.json``. Don't commit the file with your key in it.
 
       .. code-block:: json
 
@@ -146,8 +183,7 @@ Operations and limits
 ---------------------
 
 Each API call uses one Mailsac operation (see `pricing`_). ``wait_for_email``
-checks every three seconds by default, so an email that arrives within a few
-seconds costs about two to five operations. Creating an address costs nothing.
+uses three operations for the email and one for every 50 seconds without one. Creating an address costs nothing.
 The free plan includes 1,500 operations a month; paid plans start at 25,000.
 
 Requests from the server carry a ``Mailsac-Client: mcp`` header and a

@@ -5,6 +5,10 @@ build:
   os: ubuntu-lts-latest
   tools:
     python: "3.10"
+  jobs:
+    post_build:
+      # every page a second time as Markdown, for AI agents
+      - python _agents/markdown.py $READTHEDOCS_OUTPUT/html
 
 # Build documentation in the docs/ directory with Sphinx
 sphinx:

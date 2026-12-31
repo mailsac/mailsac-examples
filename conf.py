@@ -40,7 +40,10 @@ release = u''
 # ones.
 extensions = [
     # Used for tabbed code examples. https://github.com/djungelorm/sphinx-tabs
-    'sphinx_tabs.tabs'
+    'sphinx_tabs.tabs',
+    'sphinx_copybutton',
+    # Every page as Markdown for AI agents, see _agents/markdown.py
+    'sphinx_markdown_builder',
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -65,7 +68,7 @@ language = 'en'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path .
-exclude_patterns = [u'_build', 'Thumbs.db', '.DS_Store', 'venv']
+exclude_patterns = [u'_build', '_agents', 'Thumbs.db', '.DS_Store', 'venv']
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = 'sphinx'
@@ -108,6 +111,10 @@ html_static_path = ['_static']
 html_extra_path = ['_extra']
 
 html_css_files = ['custom.css']
+html_js_files = ['agents.js']
+
+# Every page has a Markdown copy, linked under its title
+html_show_sourcelink = False
 
 # Favicon location
 html_favicon = '_static/favicon-32x32.png'

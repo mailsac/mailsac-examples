@@ -31,3 +31,64 @@ background is white */
 .wy-nav-side .ethical-rtd {
     opacity: 0;
 }
+
+/* copy the page for an AI agent, under the title (agents.js) */
+.for-agents {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 18px;
+    margin: -8px 0 24px;
+    font-size: 14px;
+}
+.for-agents button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    font: 600 14px Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+.for-agents button:hover {
+    border-color: #888;
+}
+/* tables wrap their text instead of running out of the page */
+.rst-content .wy-table-responsive table td,
+.rst-content .wy-table-responsive table th {
+    white-space: normal;
+}
+/* long calls in the text wrap on phones */
+.rst-content code.literal {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.rst-content table code.literal {
+    white-space: nowrap;
+}
+.rst-content img {
+    max-width: calc(100% - 26px);
+}
+/* code on a quiet background */
+.rst-content .highlight {
+    background: #f6f7f9;
+}
+.rst-content div[class^="highlight"] pre {
+    font-size: 13px;
+    line-height: 1.5;
+}
+/* tabs side by side on phones too */
+@media (max-width: 767px) {
+    .rst-content .sphinx-tabs [role="tablist"] {
+        display: flex;
+        overflow-x: auto;
+    }
+    .rst-content .sphinx-tabs-tab {
+        flex: none;
+        white-space: nowrap;
+    }
+}

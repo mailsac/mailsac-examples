@@ -20,12 +20,23 @@ Key facts:
 - [Pricing](https://mailsac.com/pricing)
 
 ## Documentation
+
+Every page has a Markdown copy: replace `.html` in its address with `.md`.
+
 - [Docs home](https://docs.mailsac.com/en/latest/)
+- [REST API reference as one text file](https://mailsac.com/docs/api.md)
+- [Wait for an email](https://docs.mailsac.com/en/latest/services/wait_for_email.md): one call that answers with the text, links and one-time codes
+- [Spam checker](https://docs.mailsac.com/en/latest/services/spam_check.md): score from 0 to 10, SPF, DKIM, DMARC, blocklists and what to fix
+- [Inbox placement test](https://docs.mailsac.com/en/latest/services/inbox_placement.md): inbox, tab or spam at 22 real mailboxes
+- [Email previews](https://docs.mailsac.com/en/latest/services/email_previews.md): 13 pictures of an email in Gmail, Outlook, Yahoo and Apple Mail
+- [HTML email checker](https://docs.mailsac.com/en/latest/services/html_checker.md): what breaks in each email app, with the line and the fix
+- [Authenticator codes for tests](https://docs.mailsac.com/en/latest/services/authenticators.md): log in with two-factor authentication
+- [MCP server for Claude Code, Cursor and VS Code](https://docs.mailsac.com/en/latest/services/mcp_server/mcp_server.md)
 - [REST API reference](https://mailsac.com/docs/api)
-- [Email Capture (fake SMTP relay)](https://docs.mailsac.com/en/latest/services/email_capture/email_capture.html)
-- [Custom and private domains](https://docs.mailsac.com/en/latest/services/private_domains/private_domains.html)
-- [Webhooks and forwarding](https://docs.mailsac.com/en/latest/services/forwarding/forwarding.html)
-- [Subscriptions and billing FAQ](https://docs.mailsac.com/en/latest/help/subscriptions/faq.html)
+- [Email Capture (fake SMTP relay)](https://docs.mailsac.com/en/latest/services/email_capture/email_capture.md)
+- [Custom and private domains](https://docs.mailsac.com/en/latest/services/custom_domains/custom_domains.md)
+- [Webhooks and forwarding](https://docs.mailsac.com/en/latest/services/forwarding/forwarding.md)
+- [Subscriptions and billing FAQ](https://docs.mailsac.com/en/latest/help/subscriptions/faq.md)
 
 ## Comparisons
 - [Mailsac vs Mailosaur](https://mailsac.com/pages/mailsac-vs-mailosaur/)
