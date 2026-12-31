@@ -127,7 +127,7 @@ Bank of America      Banking
 
 3g. Page interaction information, such as scrolling, clicks, mouse movements and typing activity. We use it to find
 problems and improve the service. We keep it for up to 12 months and do not sell it or share it with advertisers.
-In the European Economic Area, the United Kingdom and Switzerland we collect it only with your consent
+In the European Economic Area, the United Kingdom, Switzerland and Quebec we collect it only with your consent
 (:ref:`cookies-in-europe`).
 `Turn it off in this browser <https://mailsac.com/stop-recording>`_.
 
@@ -136,8 +136,8 @@ a sent form (never what you type), the site or campaign that led you here, your 
 your device, browser and operating system, the language of your browser, whether your connection belongs to a hosting company, how fast a page loads,
 and errors on it. We use them to count visits and improve the service. We keep them for up to 12 months and do not sell them or share them with advertisers. To tell
 visitors apart, we keep a random number in your browser. A cookie also keeps for up to 90 days which site or campaign led you
-here; if you create an account, we keep that with the account. In the European Economic Area, the United Kingdom and
-Switzerland we use this number and this cookie, and keep your region and city, only with your consent (:ref:`cookies-in-europe`). `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
+here; if you create an account, we keep that with the account. In the European Economic Area, the United Kingdom,
+Switzerland and Quebec we use this number and this cookie, and keep your region and city, only with your consent (:ref:`cookies-in-europe`). `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
 
 4. Your Access To and Control Over Information
 ----------------------------------------------
@@ -196,8 +196,8 @@ usage information on our site to provide a better experience and prevent fraud, 
 
 .. _cookies-in-europe:
 
-Cookies in the European Economic Area, the United Kingdom and Switzerland
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Cookies in the European Economic Area, the United Kingdom, Switzerland and Quebec
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Before you answer, and if you press "Reject", we keep nothing in your browser that the site does not need to work.
 
 If you press "Accept", we record your visits so that we can play them back: the pages you open, clicks, scrolling, mouse
@@ -217,6 +217,9 @@ We keep your answer in a cookie for up to 180 days. You can change it at any tim
 `Cookie settings <https://mailsac.com/cookie-settings>`_. If you take back a yes, we stop at once, delete the number in your
 browser, and what we counted under it no longer appears in our statistics. A recording holds no name, only a number of its own
 that is gone when you close the tab, so we cannot tell which recordings are yours. They are deleted after 12 months at the latest.
+
+In Canada outside Quebec we count and record visits as described in 3g and 3h, without asking first. You can
+`turn both off in this browser <https://mailsac.com/stop-recording>`_ at any time. If we cannot tell your province, we ask first.
 
 10. Links and Content
 ---------------------
