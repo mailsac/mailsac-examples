@@ -131,11 +131,11 @@ In the European Economic Area, the United Kingdom and Switzerland we collect it 
 `Turn it off in this browser <https://mailsac.com/stop-recording>`_.
 
 3h. Visit statistics: which pages you open and for how long, a few steps on them such as a click on a sign-up button or
-a sent form (never what you type), the site or campaign that led you here, your country, the type of your device, browser
-and operating system, how fast a page loads, and errors on it. We use them to count visits
+a sent form (never what you type), the site or campaign that led you here, your country, region and city, the type of
+your device, browser and operating system, how fast a page loads, and errors on it. We use them to count visits
 and improve the service. We keep them for up to 12 months and do not sell them or share them with advertisers. To tell
 visitors apart, we keep a random number in your browser. In the European Economic Area, the United Kingdom and
-Switzerland we do not keep one. `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
+Switzerland we keep neither this number nor your region and city. `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
 
 4. Your Access To and Control Over Information
 ----------------------------------------------
