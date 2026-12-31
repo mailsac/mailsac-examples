@@ -188,4 +188,7 @@ What it uses
 Each run uses one preview and gives you all 13 pictures. Free includes 1 a month, Indie 2, Business and up 5.
 `10 more <https://mailsac.com/pages/email-previews/>`__ cost $30.
 
+With auto-reload, we buy the next 10 or 50 with your card when few are left, up to a monthly limit you set. Turn it on
+`where you buy previews <https://mailsac.com/v2/email-previews/buy?show=auto-reload>`__.
+
 All calls: `API reference <https://mailsac.com/docs/api#tag/Email-previews>`__

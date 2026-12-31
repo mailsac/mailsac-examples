@@ -107,7 +107,7 @@ If the email doesn't arrive
 ---------------------------
 
 - After 45 seconds the test fails with "No matching email reached" and the address.
-- Open https://mailsac.com/inbox/ followed by the address to see what arrived.
+- Open ``https://mailsac.com/inbox/EMAIL_ADDRESS`` to see what arrived.
 - Check that your app sent the email to that exact address, and that the subject matches.
 - A 401 means the API key is wrong. A 429 means the account has used its operations
   for the month.

@@ -171,7 +171,10 @@ A mailbox that has no email 30 minutes after the first one counts as missing.
 What it uses
 ------------
 
-A test counts once your first email arrives. A test you never send to is free. Free includes 1 test
-a month, Indie 3, Business and up 10. `10 more <https://mailsac.com/pages/email-spam-test/>`__ cost $10.
+A test counts when you start it. Cancel one that no email has reached yet, and you get it back. Free includes
+1 test a month, Indie 3, Business and up 10. `10 more <https://mailsac.com/pages/email-spam-test/>`__ cost $10.
+
+With auto-reload you don't run out in the middle of a build: when few are left, we buy the next 10 or 50 with your
+card, up to a monthly limit you set. Turn it on `where you buy tests <https://mailsac.com/v2/inbox-placement/buy?show=auto-reload>`__.
 
 All calls: `API reference <https://mailsac.com/docs/api#tag/Inbox-placement>`__

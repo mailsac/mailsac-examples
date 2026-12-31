@@ -111,7 +111,7 @@ DNS changes and is included in every paid plan. Put your domain in ``newAddress`
 If the email doesn't arrive
 ---------------------------
 
-- Open https://mailsac.com/inbox/ followed by the address to see what arrived.
+- Open ``https://mailsac.com/inbox/EMAIL_ADDRESS`` to see what arrived.
 - Check that your app sent the email to that exact address, and that the subject matches.
 - A 401 means the API key is wrong. A 429 means the account has used its operations
   for the month.
