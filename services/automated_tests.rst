@@ -22,6 +22,14 @@ Guides
 - `One-time codes and magic links <https://mailsac.com/pages/test-otp-and-magic-link-emails/>`_:
   the same two tests in Playwright, Cypress, Python and Selenium (Java)
 
+Checking the email itself
+-------------------------
+
+- `Email spam checker <https://mailsac.com/spam-check>`_: send your email to it and see its
+  spam score, SPF, DKIM, DMARC and blocklists, and what to fix
+- `HTML email checker <https://mailsac.com/pages/html-email-checker/>`_: paste the HTML and see
+  what breaks in Gmail, Outlook and Apple Mail
+
 Packages
 --------
 
