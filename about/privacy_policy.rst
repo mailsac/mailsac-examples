@@ -3,7 +3,7 @@
 Privacy Policy
 ==============
 
-Revised December 30, 2026
+Revised December 31, 2026
 
 Mailsac is a service of Habitat AI Incorporated.
 
@@ -127,15 +127,17 @@ Bank of America      Banking
 
 3g. Page interaction information, such as scrolling, clicks, mouse movements and typing activity. We use it to find
 problems and improve the service. We keep it for up to 12 months and do not sell it or share it with advertisers.
-In the European Economic Area, the United Kingdom and Switzerland we collect it only with your consent.
+In the European Economic Area, the United Kingdom and Switzerland we collect it only with your consent
+(:ref:`cookies-in-europe`).
 `Turn it off in this browser <https://mailsac.com/stop-recording>`_.
 
 3h. Visit statistics: which pages you open and for how long, a few steps on them such as a click on a sign-up button or
 a sent form (never what you type), the site or campaign that led you here, your country, region and city, the type of
-your device, browser and operating system, whether your connection belongs to a hosting company, how fast a page loads,
+your device, browser and operating system, the language of your browser, whether your connection belongs to a hosting company, how fast a page loads,
 and errors on it. We use them to count visits and improve the service. We keep them for up to 12 months and do not sell them or share them with advertisers. To tell
-visitors apart, we keep a random number in your browser. In the European Economic Area, the United Kingdom and
-Switzerland we keep neither this number nor your region and city. `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
+visitors apart, we keep a random number in your browser. A cookie also keeps for up to 90 days which site or campaign led you
+here; if you create an account, we keep that with the account. In the European Economic Area, the United Kingdom and
+Switzerland we use this number and this cookie, and keep your region and city, only with your consent (:ref:`cookies-in-europe`). `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
 
 4. Your Access To and Control Over Information
 ----------------------------------------------
@@ -183,9 +185,7 @@ share this information with third parties to ensure payment and provide targeted
 We use cookies on this site. A cookie is a piece of data stored on a site visitor’s device to help
 us improve your access to our site and identify repeat visitors to our site. For instance, when we
 use a cookie to identify you, you would not have to log in a password more than once, thereby saving
-time while on our site.
-
-Cookies can also enable us to track and target the interests of our users to enhance the experience on our site.
+time while on our site. A cookie can also keep which version of a page you see, so that it stays the same when you come back.
 
 Mailsac does not have third party advertisements, nor third party advertiser cookies. Mailsac does collect
 usage information on our site to provide a better experience and prevent fraud, and leverages third parties for this purpose:
@@ -193,6 +193,30 @@ usage information on our site to provide a better experience and prevent fraud, 
 - Zendesk
 - Plausible Analytics
 - Stripe
+
+.. _cookies-in-europe:
+
+Cookies in the European Economic Area, the United Kingdom and Switzerland
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Before you answer, and if you press "Reject", we keep nothing in your browser that the site does not need to work.
+
+If you press "Accept", we record your visits so that we can play them back: the pages you open, clicks, scrolling, mouse
+movements and when you type, but never what you type. We also keep a random number in your browser, so that we recognize it
+when you come back, and we count what you do on the site, how long you stay, where you came from, your country, region and city,
+your device, operating system and browser, and the language of the browser. We use this to find problems and improve the site,
+delete it after 12 months at the latest, and do not sell it or share it with advertisers. If you create an account, we keep with it which site or campaign led you here.
+
+If you press "Reject", we record nothing and keep no number. We only count which pages are opened or returned to, how fast they
+load, errors, your country, the kind of device, operating system and browser, the language of the browser, the kind of
+connection, and the site or campaign that brought you here. Until you answer, we count the same, and single steps such as a click on "Sign up" that are joined to nothing.
+
+Plausible Analytics counts for us as well, without cookies, by country, region and city: after "Reject" only the pages that are
+opened, otherwise also clicks, how far a page is scrolled and single steps such as opening the sign-up form.
+
+We keep your answer in a cookie for up to 180 days. You can change it at any time:
+`Cookie settings <https://mailsac.com/cookie-settings>`_. If you take back a yes, we stop at once, delete the number in your
+browser, and what we counted under it no longer appears in our statistics. A recording holds no name, only a number of its own
+that is gone when you close the tab, so we cannot tell which recordings are yours. They are deleted after 12 months at the latest.
 
 10. Links and Content
 ---------------------
