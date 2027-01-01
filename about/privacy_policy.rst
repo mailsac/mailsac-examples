@@ -3,7 +3,7 @@
 Privacy Policy
 ==============
 
-Revised December 31, 2026
+Revised January 1, 2027
 
 Mailsac is a service of Habitat AI Incorporated.
 
@@ -131,9 +131,9 @@ In the European Economic Area, the United Kingdom, Switzerland and Quebec we col
 (:ref:`cookies-in-europe`).
 `Turn it off in this browser <https://mailsac.com/stop-recording>`_.
 
-3h. Visit statistics: which pages you open and for how long, a few steps on them such as a click on a sign-up button or
-a sent form (never what you type), the site or campaign that led you here, your country, region and city, the type of
-your device, browser and operating system, the language of your browser, whether your connection belongs to a hosting company, how fast a page loads,
+3h. Visit statistics: which pages you open and for how long, a few steps on them such as a click on a sign-up button, a sent form
+(never what you type) or a bought plan, the site or campaign that led you here, your country, region and city, the type of
+your device, browser and operating system, whether your browser is an old version, its language, whether your connection belongs to a hosting company, how fast a page loads,
 and errors on it. We use them to count visits and improve the service. We keep them for up to 12 months and do not sell them or share them with advertisers. To tell
 visitors apart, we keep a random number in your browser. A cookie also keeps for up to 90 days which site or campaign led you
 here; if you create an account, we keep that with the account. In the European Economic Area, the United Kingdom,
