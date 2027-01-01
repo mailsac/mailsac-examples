@@ -9,7 +9,7 @@ on a paid plan, are throttled differently than messages sent to public
 addresses in the mailsac.com domain.
 
 Most customers never notice throttling on custom domains and enhanced
-addresses. It starts above about 600 messages a minute from one mail server.
+addresses. Hundreds of messages a minute are normal use.
 
 All emails received by Mailsac are subject to throttling to ensure system
 availability for all customers, both paying and free.
@@ -32,8 +32,8 @@ Most customers sending to :ref:`Enhanced Addresses <doc_private_addresses>`
 or a :ref:`Verified Custom Domain <doc_custom_domains>` will never
 experience throttling.
 
-Above about 600 messages a minute from one mail server, each message waits
-before it is accepted, about 20 seconds as a rule. It is delayed, not refused.
+A faster burst is slowed down, by about 20 seconds per message as a rule.
+None is refused.
 To receive a faster burst, see `email load testing
 <https://mailsac.com/pages/email-load-testing/>`_.
 
