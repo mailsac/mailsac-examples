@@ -248,6 +248,10 @@ Mailsac relays its own custom email services, and uses Amazon Web Services Simpl
 indefinitely by Mailsac. Some of this information may be available for free or for purchase by Mailsac partners or customers,
 if it was public at the time it was received.
 
+10e. Mail you receive with Mailsac, the database and its backups are stored in the United States only, on servers of Amazon
+Web Services. An email you send to an email preview or an inbox placement test also goes to the company that runs the test (3f)
+and to the email providers it tests, and may be stored outside the United States there.
+
 11. Surveys and Contests
 ------------------------
 From time-to-time our site requests information via surveys or contests.
