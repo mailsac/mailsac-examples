@@ -81,9 +81,9 @@ Most often, the following happens:
 2. Large message size. The max message size is 2.5MB
 3. Fast recycling. Without enough message storage, your inbound emails may be
    deleted quickly.
-4. Throttling. Non-paying customers can be throttled for sending too much. We
-   are happy to lift this for paying customers.
-   `Custom Domain <https://mailsac.com/domains>`_ are not throttled.
+4. Throttling. Mail to public inboxes is slowed, then put off, when too much
+   arrives at once. Mail to a `custom domain <https://mailsac.com/domains>`_ on
+   a paid plan has a much higher limit. See :ref:`doc_smtp_throttling`.
 
 The Mailsac Team is highly responsive to `forum <https://forum.mailsac.com>`_
 and support emails. Contact us and we will resolve your issue.
