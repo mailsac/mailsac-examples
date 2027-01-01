@@ -18,7 +18,9 @@ Key details:
 * **Temporary Domain**: Your load test domain becomes valid 5 minutes after creation
   and remains active for 8 hours.
 * **Email Handling**: You can send emails to any address within the domain.
-  Emails are counted and displayed in your dashboard.
+  Emails are counted, not stored: the dashboard shows how many arrived, and
+  they can't be opened. To read the emails of a test, send them to an address
+  on your :ref:`custom domain <doc_custom_domains>`.
 * **Operations Limit**: Each email received counts towards your monthly
   :ref:`Operations limit<doc_api_calls>`.
 
