@@ -156,7 +156,7 @@ Bank of America      Banking
 
 4. Your Access To and Control Over Information
 ----------------------------------------------
-You may opt out of specials and new products of features from us.
+You may opt out of specials and new products or features from us.
 
 Mailsac will send account holders system notifications via email which directly affect your service, your subscriptions,
 billing and payment requests, and new services ordered by you. We may not allow you to opt-out of these notifications, due to
@@ -277,13 +277,13 @@ any other site that collects personally identifiable information.
 Users agree to exercise extreme caution when visiting links and downloading attachments in emails received by this website.
 
 Mailsac makes a best-effort to block links and image downloads, but this technology is not perfect. A user on our site
-may also click into rendered HTML emails and we are not responsibile for those contents. We encourage users to be weary
+may also click into rendered HTML emails and we are not responsible for those contents. We encourage users to be wary
 of viewing raw or rendered email contents.
 
 10c. Outgoing mail sent through this service may be interceptable or publicly viewable and shared with
 third parties. We may use a third party to store or deliver email and in such cases it may be
 subject to the terms and policies of those respective services. This site is not responsible for
-anything resulting from the presence of you data in their handling.
+anything resulting from the presence of your data in their handling.
 
 Mailsac relays its own custom email services, and uses Amazon Web Services Simple Email Services (AWS SES) to send outgoing mail.
 
