@@ -125,19 +125,34 @@ Unspam               Email previews and inbox placement tests
 Bank of America      Banking
 ===================  ============================================================
 
-3g. Page interaction information, such as scrolling, clicks, mouse movements and typing activity. We use it to find
-problems and improve the service. We keep it for up to 12 months and do not sell it or share it with advertisers.
-In the European Economic Area, the United Kingdom, Switzerland and Quebec we collect it only with your consent
-(:ref:`cookies-in-europe`).
-`Turn it off in this browser <https://mailsac.com/stop-recording>`_.
+3g. Interaction data. We collect this while you use the site.
 
-3h. Visit statistics: which pages you open and for how long, a few steps on them such as a click on a sign-up button, a sent form
-(never what you type) or a bought plan, the site or campaign that led you here, your country, region and city, the type of
-your device, browser and operating system, whether your browser is an old version, its language, whether your connection belongs to a hosting company, how fast a page loads,
-and errors on it. We use them to count visits and improve the service. We keep them for up to 12 months and do not sell them or share them with advertisers. To tell
-visitors apart, we keep a random number in your browser. A cookie also keeps for up to 90 days which site or campaign led you
-here; if you create an account, we keep that with the account. In the European Economic Area, the United Kingdom,
-Switzerland and Quebec we use this number and this cookie, and keep your region and city, only with your consent (:ref:`cookies-in-europe`). `Turn visit statistics off in this browser <https://mailsac.com/stop-recording>`_.
+- 3g-i. Scope: how you operate a page, for example clicks, scrolling, mouse movement and typing activity.
+- 3g-ii. Purpose: troubleshooting and improving the service.
+- 3g-iii. Retention: 12 months or less.
+- 3g-iv. Disclosure: not sold. Not passed to advertisers.
+- 3g-v. Consent: in the European Economic Area, the United Kingdom, Switzerland and Quebec, nothing of this is collected without
+  your consent. See :ref:`clauses 7a to 7f <cookies-in-europe>`.
+- 3g-vi. Opt-out: `switch this collection off in your browser <https://mailsac.com/stop-recording>`_.
+
+3h. Visit statistics. We collect these when you visit the site.
+
+- 3h-i. Pages: each page you open, time spent on it, its loading speed, and errors that occur on it.
+- 3h-ii. Steps: a small number of actions on those pages. Examples: a click on a sign-up button, the purchase of a plan, or
+  the fact that a form was sent. What you type into it is never included.
+- 3h-iii. Origin: the site or campaign you arrived from.
+- 3h-iv. Location: country, region and city.
+- 3h-v. Client: type of device, browser and operating system, browser language, and whether the browser version is outdated.
+- 3h-vi. Network: whether your connection belongs to a hosting company.
+- 3h-vii. Purpose: counting visits and improving the service.
+- 3h-viii. Retention and disclosure: 12 months or less. Not sold. Not passed to advertisers.
+- 3h-ix. Visitor number: a random number stored in your browser. It separates one visitor from another.
+- 3h-x. Origin cookie: stores the origin (3h-iii) for 90 days or less. If you create an account, the origin is stored with the
+  account.
+- 3h-xi. Consent: in the European Economic Area, the United Kingdom, Switzerland and Quebec, we use the
+  visitor number and the origin cookie, and store region and city, with your consent only. See
+  :ref:`clauses 7a to 7f <cookies-in-europe>`.
+- 3h-xii. Opt-out: `switch visit statistics off in your browser <https://mailsac.com/stop-recording>`_.
 
 4. Your Access To and Control Over Information
 ----------------------------------------------
@@ -185,7 +200,8 @@ share this information with third parties to ensure payment and provide targeted
 We use cookies on this site. A cookie is a piece of data stored on a site visitor’s device to help
 us improve your access to our site and identify repeat visitors to our site. For instance, when we
 use a cookie to identify you, you would not have to log in a password more than once, thereby saving
-time while on our site. A cookie can also keep which version of a page you see, so that it stays the same when you come back.
+time while on our site. Where a page exists in more than one version, a cookie may store the version you were given, in order
+to show you the same one on your next visit.
 
 Mailsac does not have third party advertisements, nor third party advertiser cookies. Mailsac does collect
 usage information on our site to provide a better experience and prevent fraud, and leverages third parties for this purpose:
@@ -196,30 +212,57 @@ usage information on our site to provide a better experience and prevent fraud, 
 
 .. _cookies-in-europe:
 
-Cookies in the European Economic Area, the United Kingdom, Switzerland and Quebec
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Before you answer, and if you press "Reject", we keep nothing in your browser that the site does not need to work.
+Consent: European Economic Area, United Kingdom, Switzerland, Quebec
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Clauses 7a to 7f apply to visitors in the places named in this heading. "Accept" and "Reject" are the two answers to our cookie
+question. Clause 7g covers Canada.
 
-If you press "Accept", we record your visits so that we can play them back: the pages you open, clicks, scrolling, mouse
-movements and when you type, but never what you type. We also keep a random number in your browser, so that we recognize it
-when you come back, and we count what you do on the site, how long you stay, where you came from, your country, region and city,
-your device, operating system and browser, and the language of the browser. We use this to find problems and improve the site,
-delete it after 12 months at the latest, and do not sell it or share it with advertisers. If you create an account, we keep with it which site or campaign led you here.
+7a. No answer yet
 
-If you press "Reject", we record nothing and keep no number. We only count which pages are opened or returned to, how fast they
-load, errors, your country, the kind of device, operating system and browser, the language of the browser, the kind of
-connection, and the site or campaign that brought you here. Until you answer, we count the same, and single steps such as a click on "Sign up" that are joined to nothing.
+- 7a-i. No recording and no visitor number. Browser storage: only what the site needs to work.
+- 7a-ii. Counting: the items in 7c-ii, plus single steps, for example a click on "Sign up". Each step stands alone and is not
+  linked to anything else.
 
-Plausible Analytics counts for us as well, without cookies, by country, region and city: after "Reject" only the pages that are
-opened, otherwise also clicks, how far a page is scrolled and single steps such as opening the sign-up form.
+7b. After "Accept"
 
-We keep your answer in a cookie for up to 180 days. You can change it at any time:
-`Cookie settings <https://mailsac.com/cookie-settings>`_. If you take back a yes, we stop at once, delete the number in your
-browser, and what we counted under it no longer appears in our statistics. A recording holds no name, only a number of its own
-that is gone when you close the tab, so we cannot tell which recordings are yours. They are deleted after 12 months at the latest.
+- 7b-i. Recording: we record your visits and can replay them. A recording covers the pages opened, clicks, scrolling, mouse
+  movement and the moments at which you type. It never contains what you type.
+- 7b-ii. Visitor number: a random number is stored in your browser and identifies that browser on later visits.
+- 7b-iii. Counting: length of stay, actions on the site, location (country, region, city), browser and its language, operating
+  system, device, and the site or campaign you arrived from.
+- 7b-iv. Purpose: troubleshooting and improving the site.
+- 7b-v. Retention and disclosure: deleted after 12 months at most. Not sold. Not passed to advertisers.
+- 7b-vi. Account: if you create one, we store the site or campaign you arrived from with it.
 
-In Canada outside Quebec we count and record visits as described in 3g and 3h, without asking first. You can
-`turn both off in this browser <https://mailsac.com/stop-recording>`_ at any time. If we cannot tell your province, we ask first.
+7c. After "Reject"
+
+- 7c-i. No recording and no visitor number. Browser storage: only what the site needs to work.
+- 7c-ii. Our own counting, limited to: the site or campaign you arrived from, country, type of connection, type of browser,
+  operating system and device, browser language, pages opened or returned to, loading speed, and errors.
+
+7d. Plausible Analytics
+
+- 7d-i. This provider also counts visits for us. It sets no cookies. Its figures are broken down by country, region and city.
+- 7d-ii. Counted after "Reject": the pages opened, nothing else.
+- 7d-iii. Counted in all other cases: also clicks, scroll depth and single steps, for example opening the sign-up form.
+
+7e. Storing and changing your answer
+
+- 7e-i. Your answer is stored in a cookie for 180 days or less.
+- 7e-ii. To change it at any time, open `Cookie settings <https://mailsac.com/cookie-settings>`_.
+
+7f. Withdrawing an "Accept"
+
+- 7f-i. We end recording and counting under 7b immediately and delete the visitor number from your browser.
+- 7f-ii. Data counted under that number is no longer shown in our statistics.
+- 7f-iii. We cannot tell which recordings are yours: a recording carries no name, only its own number, and that number is lost
+  when the tab is closed. Recordings are deleted after 12 months at most.
+
+7g. Canada
+
+- 7g-i. Outside Quebec, we record and count visits as described in 3g and 3h and do not ask first.
+- 7g-ii. Opt-out at any time: `switch both off in your browser <https://mailsac.com/stop-recording>`_.
+- 7g-iii. If we cannot determine the province, we ask first, as in Quebec.
 
 10. Links and Content
 ---------------------
