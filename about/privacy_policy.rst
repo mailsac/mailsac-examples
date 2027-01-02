@@ -143,7 +143,7 @@ Bank of America      Banking
   the fact that a form was sent. What you type into it is never included.
 - 3h-iii. Origin: the site, campaign or advertisement you arrived from.
 - 3h-iv. Location: country, region and city.
-- 3h-v. Client: type of device, browser and operating system, browser language, and whether the browser version is outdated.
+- 3h-v. Client: type of device, operating system, browser, its version and its language.
 - 3h-vi. Network: whether your connection belongs to a hosting company.
 - 3h-vii. Purpose: counting visits and improving the service.
 - 3h-viii. Retention and disclosure: 12 months or less. Not sold. Not passed to advertisers.
@@ -230,8 +230,8 @@ question. Clause 7g covers Canada.
   movement and the moments at which you type. It never contains what you type.
 - 7b-ii. Visitor number: a random number is stored in your browser and identifies that browser on later visits. It is also
   linked to the page on which you accept and to any pages opened directly before it without a full page load.
-- 7b-iii. Counting: length of stay, scroll depth, actions on the site, location (country, region, city), browser and its language, operating
-  system, device, and the site, campaign or advertisement you arrived from.
+- 7b-iii. Counting: length of stay, scroll depth, actions on the site, location (country, region, city), browser, its version and its
+  language, operating system, device, and the site, campaign or advertisement you arrived from.
 - 7b-iv. Purpose: troubleshooting and improving the site.
 - 7b-v. Retention and disclosure: deleted after 12 months at most. Not sold. Not passed to advertisers.
 - 7b-vi. Account: if you create one, we store the site or campaign you arrived from with it.
